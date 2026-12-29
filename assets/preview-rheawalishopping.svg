@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none">
+  <defs>
+    <linearGradient id="igGrad" x1="0" y1="0" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#833AB4"/>
+      <stop offset="50%" stop-color="#E1306C"/>
+      <stop offset="100%" stop-color="#F77737"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" fill="#2A0F1B"/>
+  <rect x="24" y="24" width="592" height="332" rx="18" fill="#FFF8F5"/>
+  <rect x="24" y="24" width="592" height="54" rx="18" fill="url(#igGrad)"/>
+  <circle cx="58" cy="51" r="15" fill="#FFF8F5"/>
+  <text x="51" y="57" fill="#E1306C" font-family="Georgia, serif" font-size="16" font-weight="700">R</text>
+  <text x="84" y="48" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="15" font-weight="800">@rheawalishopping</text>
+  <text x="84" y="65" fill="#FFE4EC" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Instagram • Ethnic &amp; Desi Fashion Curation</text>
+  <rect x="46" y="98" width="172" height="232" rx="14" fill="#FDE8EE" stroke="#F9A8D4"/>
+  <text x="64" y="132" fill="#9D174D" font-family="Georgia, serif" font-size="22" font-weight="700">Suits &amp;</text>
+  <text x="64" y="158" fill="#9D174D" font-family="Georgia, serif" font-style="italic" font-size="22">Sarees</text>
+  <rect x="64" y="180" width="136" height="82" rx="10" fill="#FFFFFF"/>
+  <text x="78" y="218" fill="#BE185D" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">Festive &amp; Daily</text>
+  <text x="78" y="236" fill="#64748B" font-family="Segoe UI, sans-serif" font-size="11">Curated Ethnic Looks</text>
+  <rect x="64" y="278" width="110" height="28" rx="14" fill="#E1306C"/>
+  <text x="80" y="296" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">Shop Reels ↗</text>
+  <rect x="234" y="98" width="172" height="232" rx="14" fill="#FEF3C7" stroke="#FCD34D"/>
+  <text x="252" y="132" fill="#92400E" font-family="Georgia, serif" font-size="22" font-weight="700">Bangles &amp;</text>
+  <text x="252" y="158" fill="#92400E" font-family="Georgia, serif" font-style="italic" font-size="22">Lipsticks</text>
+  <rect x="252" y="180" width="136" height="82" rx="10" fill="#FFFFFF"/>
+  <text x="266" y="218" fill="#B45309" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">Beauty &amp; Style</text>
+  <text x="266" y="236" fill="#64748B" font-family="Segoe UI, sans-serif" font-size="11">Desi Accessories</text>
+  <rect x="252" y="278" width="124" height="28" rx="14" fill="#92400E"/>
+  <text x="268" y="296" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">Pocket-Friendly</text>
+  <rect x="422" y="98" width="172" height="232" rx="14" fill="#1F1020"/>
+  <text x="440" y="136" fill="#F6C324" font-family="Georgia, serif" font-size="20" font-weight="700">Rhea Wali</text>
+  <text x="440" y="160" fill="#F6C324" font-family="Georgia, serif" font-style="italic" font-size="20">Shopping</text>
+  <text x="440" y="198" fill="#F3E8FF" font-family="Segoe UI, sans-serif" font-size="12">Short-form Reels</text>
+  <text x="440" y="218" fill="#F3E8FF" font-family="Segoe UI, sans-serif" font-size="12">Fashion &amp; Finds</text>
+  <text x="440" y="238" fill="#F3E8FF" font-family="Segoe UI, sans-serif" font-size="12">Creator Brand</text>
+  <rect x="440" y="278" width="136" height="28" rx="14" fill="#F6C324"/>
+  <text x="454" y="296" fill="#151412" font-family="Segoe UI, sans-serif" font-size="11" font-weight="800">Open Instagram ↗</text>
+</svg>
