@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none">
+  <rect width="640" height="380" fill="#0E223D"/>
+  <rect x="24" y="24" width="592" height="332" rx="16" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="592" height="44" rx="16" fill="#16355E"/>
+  <circle cx="48" cy="46" r="6" fill="#F87171"/><circle cx="68" cy="46" r="6" fill="#FBBF24"/><circle cx="88" cy="46" r="6" fill="#34D399"/>
+  <text x="114" y="51" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Thermo Fisher Scientific • Global Checkout</text>
+  <rect x="46" y="90" width="330" height="242" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="64" y="120" fill="#0F172A" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Multi-Region Checkout</text>
+  <rect x="64" y="136" width="84" height="24" rx="12" fill="#DBEAFE"/><text x="80" y="152" fill="#1D4ED8" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">USD / EUR</text>
+  <rect x="156" y="136" width="76" height="24" rx="12" fill="#DCFCE7"/><text x="172" y="152" fill="#15803D" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">i18n Ready</text>
+  <rect x="240" y="136" width="96" height="24" rx="12" fill="#FEF3C7"/><text x="253" y="152" fill="#B45309" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">React / Next.js</text>
+  <rect x="64" y="178" width="290" height="36" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <rect x="64" y="226" width="290" height="36" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <rect x="64" y="276" width="170" height="38" rx="19" fill="#E11D48"/>
+  <text x="92" y="300" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">Complete Order →</text>
+  <rect x="394" y="90" width="200" height="242" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="412" y="120" fill="#0F172A" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Order Summary</text>
+  <rect x="412" y="138" width="164" height="12" rx="6" fill="#CBD5E1"/>
+  <rect x="412" y="162" width="120" height="12" rx="6" fill="#CBD5E1"/>
+  <line x1="412" y1="196" x2="576" y2="196" stroke="#CBD5E1"/>
+  <text x="412" y="226" fill="#16355E" font-family="Segoe UI, sans-serif" font-size="22" font-weight="800">$4,820.00</text>
+  <text x="412" y="252" fill="#475569" font-family="Segoe UI, sans-serif" font-size="11">Node.js API • Jest / RTL Tested</text>
+</svg>
