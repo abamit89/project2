@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="#151412" stroke="#F6C324" stroke-width="4"/>
+  <!-- Outer creative spark corner -->
+  <path d="M90 22L92.6 29.4L100 32L92.6 34.6L90 42L87.4 34.6L80 32L87.4 29.4L90 22Z" fill="#F6C324"/>
+  <!-- Geometric A + Creative Pen/Code Chevron Monogram -->
+  <path d="M31 92L56 28H65L90 92H76.5L70.8 76H49.5L43.8 92H31ZM53.5 65H66.8L60.2 44.8L53.5 65Z" fill="#F6F2E9"/>
+  <!-- Marigold dynamic crossbar / accent slash -->
+  <path d="M47 69L75 63.5L72.5 72.5L44.5 77.5L47 69Z" fill="#F6C324"/>
+</svg>
